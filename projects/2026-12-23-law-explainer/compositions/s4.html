@@ -1,0 +1,29 @@
+<template>
+<style>
+#root{position:absolute;inset:0}
+</style>
+<div id="root" data-composition-id="s4" data-width="1080" data-height="1920">
+  <div id="s4-stage" class="layer">
+    <div id="s4-a" class="layer lt">
+      <div class="ln " style="top:366px;font-size:64px"><span class="w" data-t="0.02">practise</span></div>
+      <div class="ln hero" style="top:446px;font-size:98px"><span class="m"><span class="h" data-t="0.48">scenario</span></span><span class="m"><span class="h" data-t="1.1">-based</span></span></div>
+      <div class="ln hero" style="top:562px;font-size:144px"><span class="m"><span class="h acl" data-t="1.44">questions</span></span></div>
+    </div>
+    <div id="s4-b" class="layer lt">
+      <div class="ln " style="top:306px;font-size:60px"><span class="w" data-t="2.45">and</span> <span class="w" data-t="2.72">understand</span></div>
+      <div class="ln hero" style="top:362px;font-size:216px"><span class="m"><span class="h acl" data-t="3.24">why</span></span></div>
+      <div class="ln " style="top:612px;font-size:60px"><span class="w" data-t="3.55">each</span> <span class="w" data-t="3.95">answer</span> <span class="w" data-t="4.35">is</span></div>
+      <div class="ln hero" style="top:692px;font-size:104px"><span class="m"><span class="h acl" data-t="4.71">right</span></span> <span class="m"><span class="h" data-t="5.21">or</span></span> <span class="m"><span class="h" data-t="5.59">wrong.</span></span></div>
+    </div>
+  </div>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+wordsIn(tl, "#s4-stage");
+tl.to("#s4-a", { opacity: 0, y: -26, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, 2.26);
+tl.to("#s4-b", { opacity: 0, y: -26, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, 6.05);
+window.__timelines["s4"] = tl;
+}
+</script>
+</template>

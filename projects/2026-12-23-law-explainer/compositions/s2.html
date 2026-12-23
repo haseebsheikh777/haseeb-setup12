@@ -1,0 +1,30 @@
+<template>
+<style>
+#root{position:absolute;inset:0}
+</style>
+<div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+  <div id="s2-stage" class="layer">
+    <div id="s2-why" class="ln hero dk" style="top:424px;font-size:276px"><span class="m"><span class="h thin" data-t="0">Why?</span></span></div>
+    <div id="s2-a" class="layer dk">
+      <div class="ln " style="top:330px;font-size:60px"><span class="w" data-t="0.64">Because</span> <span class="w" data-t="0.92">the</span> <span class="w" data-t="1.2">exam</span></div>
+      <div class="ln " style="top:404px;font-size:60px"><span class="w" data-t="1.54">isn't</span> <span class="w" data-t="1.86">just</span> <span class="w" data-t="2.18">about</span></div>
+      <div id="s2-law" class="ln hero" style="top:486px;font-size:98px"><span class="m"><span class="h" data-t="2.42">knowing</span></span> <span class="m"><span class="h" data-t="2.7">the</span></span> <span class="m"><span class="h" data-t="2.96">law.</span></span></div>
+    </div>
+    <div id="s2-b" class="layer dk">
+      <div class="ln " style="top:610px;font-size:56px"><span class="w" data-t="3.54">It's</span> <span class="w" data-t="3.86">about</span> <span class="w" data-t="4.12">knowing</span> <span class="w" data-t="4.36">how</span> <span class="w" data-t="4.58">to</span></div>
+    </div>
+    <div class="ln hero" style="top:668px;font-size:142px"><span class="m"><span class="h acl" data-t="4.88">apply</span></span> <span class="m"><span class="h acl" data-t="5.18">it.</span></span></div>
+  </div>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+wordsIn(tl, "#s2-stage");
+tl.to("#s2-why", { opacity: 0, scale: 0.9, filter: "blur(12px)", duration: 0.18, ease: "power2.in" }, 0.5);
+tl.to("#s2-law", { opacity: 0.62, duration: 0.4, ease: "power1.out" }, 3.6);
+tl.set("#s2-a, #s2-b", { color: "#0B2226" }, 4.98);
+tl.to("#s2-stage", { opacity: 0, x: -160, filter: "blur(12px)", duration: 0.2, ease: "power3.in" }, 5.51);
+window.__timelines["s2"] = tl;
+}
+</script>
+</template>

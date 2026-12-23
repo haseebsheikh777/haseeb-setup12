@@ -1,0 +1,43 @@
+<template>
+<style>
+#root{position:absolute;inset:0}
+.st{position:absolute;width:195px;background:#fff;border-radius:18px 18px 0 0}
+.st u{position:absolute;inset:0;border-radius:18px 18px 0 0;background:var(--color-accent);opacity:0}
+#s6-ball{position:absolute;left:0;top:0;width:76px;height:76px;border-radius:38px;background:#1A1A1A}
+</style>
+<div id="root" data-composition-id="s6" data-width="1080" data-height="1920">
+  <div id="s6-stage" class="layer">
+    <div id="s6-name" class="ln hero" style="top:375px;font-size:166px"><span class="c">Z</span><span class="c">e</span><span class="c">d</span><span class="c">e</span><span class="c">n</span><span class="c">c</span><span class="c">e</span></div>
+    <div class="ln" style="top:590px;font-size:74px"><span class="w" data-t="1.37">Your</span> <span class="w" data-t="1.63">next</span> <span class="w" data-t="1.93">step</span></div>
+    <div class="ln" style="top:680px;font-size:62px"><span class="w" data-t="2.23">towards</span> <span class="w" data-t="2.59">qualification.</span></div>
+    <svg id="s6-flag" style="position:absolute;left:850px;top:868px" width="130" height="152" viewBox="0 0 130 152"><path d="M12 6V152" stroke="#1A1A1A" stroke-width="10" stroke-linecap="round"/><path d="M17 12H112L90 42L112 72H17Z" fill="#0E7A55"/></svg>
+    <div id="st0" class="st soft" style="left:150px;top:1380px;height:120px"><u></u></div>
+    <div id="st1" class="st soft" style="left:345px;top:1260px;height:240px"><u></u></div>
+    <div id="st2" class="st soft" style="left:540px;top:1140px;height:360px"><u></u></div>
+    <div id="st3" class="st soft" style="left:735px;top:1020px;height:480px"><u></u></div>
+    <div id="s6-ball" class="soft"></div>
+  </div>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+wordsIn(tl, "#s6-stage");
+tl.fromTo("#s6-name .c", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "power2.out", stagger: 0.06 }, 0);
+[0, 1, 2, 3].forEach(function (i) {
+  tl.fromTo("#st" + i, { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.55, ease: "power4.out" }, 0.1 + i * 0.12);
+});
+tl.fromTo("#s6-ball", { x: 209, y: 1100, opacity: 0 }, { y: 1304, opacity: 1, duration: 0.35, ease: "power2.in" }, 0.45);
+function hop(x, top, t) {
+  tl.to("#s6-ball", { x: x, duration: 0.4, ease: "power1.inOut" }, t);
+  tl.to("#s6-ball", { y: top - 150, duration: 0.2, ease: "power2.out" }, t);
+  tl.to("#s6-ball", { y: top - 76, duration: 0.2, ease: "power2.in" }, t + 0.2);
+}
+hop(404, 1260, 1.05);
+hop(599, 1140, 1.75);
+tl.to("#st2 u", { opacity: 1, duration: 0.22, ease: "power1.out" }, 2.1);
+tl.fromTo("#s6-flag", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.4, ease: "back.out(1.4)" }, 2.55);
+tl.to({}, { duration: 0.01 }, 3.53);
+window.__timelines["s6"] = tl;
+}
+</script>
+</template>

@@ -1,0 +1,32 @@
+<template>
+<style>
+#root{position:absolute;inset:0}
+#s5-cut{position:absolute;left:215px;top:634px;width:650px;height:7px;border-radius:4px;background:#4FD9E0}
+</style>
+<div id="root" data-composition-id="s5" data-width="1080" data-height="1920">
+  <div id="s5-stage" class="layer">
+    <div id="s5-a" class="layer dk">
+      <div class="ln hero" style="top:330px;font-size:84px"><span class="m"><span class="h" data-t="0.05">Effective</span></span> <span class="m"><span class="h" data-t="0.6">revision</span></span></div>
+      <div class="ln " style="top:446px;font-size:60px"><span class="w" data-t="1.06">isn't</span> <span class="w" data-t="1.5">about</span> <span class="w" data-t="1.92">studying</span></div>
+      <div id="s5-hard" class="ln hero" style="top:530px;font-size:188px"><span class="m"><span class="h thin" data-t="2.32">harder.</span></span></div>
+      <div id="s5-cut"></div>
+    </div>
+    <div id="s5-b" class="layer dk">
+      <div class="ln " style="top:400px;font-size:64px"><span class="w" data-t="3.34">It's</span> <span class="w" data-t="3.6">about</span> <span class="w" data-t="3.94">studying</span></div>
+      <div class="ln hero" style="top:490px;font-size:178px"><span class="m"><span class="h acl" data-t="4.48">smarter.</span></span></div>
+    </div>
+  </div>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+wordsIn(tl, "#s5-stage");
+tl.fromTo("#s5-cut", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.35, ease: "power3.inOut" }, 2.72);
+tl.to("#s5-hard", { opacity: 0.65, duration: 0.3, ease: "none" }, 2.8);
+tl.to("#s5-a", { opacity: 0, y: -26, filter: "blur(10px)", duration: 0.18, ease: "power2.in" }, 3.16);
+tl.to("#s5-b", { color: "#0B2226", duration: 0.12, ease: "none" }, 4.3);
+tl.to("#s5-b", { opacity: 0, y: -26, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, 5.2);
+window.__timelines["s5"] = tl;
+}
+</script>
+</template>

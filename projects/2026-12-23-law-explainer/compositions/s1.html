@@ -1,0 +1,29 @@
+<template>
+<style>
+#root{position:absolute;inset:0}
+</style>
+<div id="root" data-composition-id="s1" data-width="1080" data-height="1920">
+  <div id="s1-stage" class="layer">
+    <div id="s1-a" class="layer dk">
+      <div class="ln " style="top:322px;font-size:64px"><span id="s1-w0">You</span> <span class="w" data-t="0.2">could</span> <span class="w" data-t="0.42">memorise</span></div>
+      <div class="ln hero" style="top:412px;font-size:136px"><span class="m"><span class="h" data-t="1.06">every</span></span> <span class="m"><span class="h" data-t="1.55">legal</span></span></div>
+      <div class="ln hero" style="top:556px;font-size:152px"><span class="m"><span class="h" data-t="1.92">principle</span></span></div>
+    </div>
+    <div id="s1-b" class="layer dk">
+      <div class="ln " style="top:322px;font-size:64px"><span class="w" data-t="2.84">and</span> <span class="w" data-t="3.1">still</span></div>
+      <div class="ln hero" style="top:400px;font-size:142px"><span class="m"><span class="h" data-t="3.5">struggle</span></span></div>
+      <div class="ln " style="top:560px;font-size:58px"><span class="w" data-t="3.9">with</span> <span class="w" data-t="4.14">the</span></div>
+      <div class="ln hero" style="top:616px;font-size:204px"><span class="m"><span class="h thin acd" data-t="4.44">SQE1</span></span></div>
+    </div>
+  </div>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+wordsIn(tl, "#s1-stage");
+tl.to("#s1-a", { opacity: 0, y: -26, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, 2.62);
+tl.to("#s1-b", { opacity: 0, y: -26, filter: "blur(10px)", duration: 0.2, ease: "power2.in" }, 5.5);
+window.__timelines["s1"] = tl;
+}
+</script>
+</template>

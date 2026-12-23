@@ -1,0 +1,52 @@
+<template>
+<style>
+#root{position:absolute;inset:0}
+.bk{position:absolute;height:90px;border-radius:12px}
+.bk i{position:absolute;top:0;bottom:0;width:12px;background:rgba(255,255,255,.28)}
+.bk i.r{right:70px}.bk i.l{left:70px}
+.bk b{position:absolute;left:130px;top:36px;height:18px;width:210px;border-radius:9px;background:rgba(255,255,255,.55)}
+.bk.lt i{background:rgba(26,26,26,.16)}.bk.lt b{background:rgba(26,26,26,.32)}
+</style>
+<div id="root" data-composition-id="s1" data-width="1080" data-height="1920">
+  <div id="s1-stage" class="layer">
+    <div id="s1-a" class="layer">
+      <div class="ln" style="top:330px;font-size:66px"><span id="s1-w0">You</span> <span class="w" data-t="0.22">could</span> <span class="w" data-t="0.44">memorise</span></div>
+      <div class="ln hero" style="top:425px;font-size:122px"><span class="w" data-t="1.1">every</span> <span class="w" data-t="1.6">legal</span></div>
+      <div class="ln hero" style="top:550px;font-size:148px"><span class="w" data-t="1.98">principle</span></div>
+    </div>
+    <div id="s1-b" class="layer">
+      <div class="ln" style="top:330px;font-size:66px"><span class="w" data-t="2.84">and</span> <span class="w" data-t="3.14">still</span></div>
+      <div class="ln hero" style="top:412px;font-size:128px"><span class="w" data-t="3.56">struggle</span></div>
+      <div class="ln" style="top:555px;font-size:58px"><span class="w" data-t="3.94">with</span> <span class="w" data-t="4.18">the</span></div>
+      <div id="s1-sqe" class="ln hero" style="top:620px;font-size:206px">SQE1</div>
+    </div>
+    <div id="s1-stack" class="layer" data-layout-allow-overflow>
+      <div id="bk0" class="bk soft" style="left:190px;top:1510px;width:700px;background:#1A1A1A"><i class="l"></i><b></b><i class="r"></i></div>
+      <div id="bk1" class="bk soft lt" style="left:225px;top:1418px;width:640px;background:#fff"><i class="l"></i><b></b><i class="r"></i></div>
+      <div id="bk2" class="bk soft" style="left:205px;top:1326px;width:680px;background:#6F6F6A"><i class="l"></i><b></b><i class="r"></i></div>
+      <div id="bk3" class="bk soft" style="left:240px;top:1234px;width:610px;background:#1A1A1A"><i class="l"></i><b></b><i class="r"></i></div>
+      <div id="bk4" class="bk soft lt" style="left:215px;top:1142px;width:650px;background:#C9C9C4"><i class="l"></i><b></b><i class="r"></i></div>
+      <div id="bk5" class="bk soft" style="left:250px;top:1050px;width:600px;background:#33332F"><i class="l"></i><b></b><i class="r"></i></div>
+      <div id="bk6" class="bk soft lt" style="left:230px;top:958px;width:630px;background:#fff"><i class="l"></i><b></b><i class="r"></i></div>
+    </div>
+  </div>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+wordsIn(tl, "#s1-stage");
+[[3, 0.46], [4, 1.1], [5, 1.58], [6, 1.98]].forEach(function (b) {
+  tl.fromTo("#bk" + b[0], { y: -240, opacity: 0, rotation: -5 }, { y: 0, opacity: 1, rotation: 0, duration: 0.42, ease: "power4.out" }, b[1]);
+});
+tl.to("#s1-a", { opacity: 0, filter: "blur(10px)", duration: 0.18, ease: "power2.in" }, 2.66);
+// "struggle": the stack leans, the top book slides off
+tl.fromTo("#s1-stack", { rotation: 0, transformOrigin: "82% 83%" }, { rotation: 7, duration: 0.8, ease: "power2.inOut" }, 3.5);
+for (let i = 1; i < 6; i++) tl.fromTo("#bk" + i, { x: 0 }, { x: i * 11, duration: 0.8, ease: "power2.inOut" }, 3.5);
+tl.fromTo("#bk6", { x: 0 }, { x: 120, duration: 0.8, ease: "power2.in" }, 3.5);
+tl.to("#bk6", { x: 560, y: 1700, rotation: 80, duration: 0.7, ease: "power1.in" }, 4.3);
+tl.fromTo("#s1-sqe", { opacity: 0, scale: 1.25, filter: "blur(12px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.34, ease: "power4.out" }, 4.5);
+tl.to("#s1-stage", { opacity: 0, scale: 1.12, filter: "blur(16px)", duration: 0.22, ease: "power3.in" }, 5.66);
+window.__timelines["s1"] = tl;
+}
+</script>
+</template>

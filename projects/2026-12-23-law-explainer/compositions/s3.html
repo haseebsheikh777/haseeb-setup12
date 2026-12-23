@@ -1,0 +1,22 @@
+<template>
+<style>
+#root{position:absolute;inset:0}
+</style>
+<div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
+  <div id="s3-stage" class="layer">
+    <div class="layer lt">
+      <div class="ln " style="top:372px;font-size:64px"><span class="w" data-t="0.02">Instead</span> <span class="w" data-t="0.38">of</span></div>
+      <div class="ln hero" style="top:456px;font-size:134px"><span class="m"><span class="h" data-t="0.64">repeatedly</span></span></div>
+      <div class="ln " style="top:614px;font-size:76px"><span class="w" data-t="1.07">reading</span> <span class="w" data-t="1.47">your</span> <span class="w" data-t="1.77">notes,</span></div>
+    </div>
+  </div>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+wordsIn(tl, "#s3-stage");
+tl.to("#s3-stage", { opacity: 0, x: -160, filter: "blur(12px)", duration: 0.2, ease: "power3.in" }, 2.36);
+window.__timelines["s3"] = tl;
+}
+</script>
+</template>

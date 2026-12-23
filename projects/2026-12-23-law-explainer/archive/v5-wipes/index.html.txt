@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" >
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#071A1D}
+body{font-family:Outfit,sans-serif;font-weight:400}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:0}
+.scene{z-index:5}
+.layer{position:absolute;inset:0}
+.ln{position:absolute;left:0;width:1080px;text-align:center;white-space:nowrap;line-height:1;letter-spacing:-.015em}
+.hero{font-weight:400;letter-spacing:-.035em}
+.thin{font-weight:300;letter-spacing:-.02em}
+.w,.h,.m{display:inline-block}
+.m{overflow:hidden;padding:.06em .05em .24em;margin:-.06em -.05em -.24em;vertical-align:top}
+.dk{color:#F1FAFA}.lt{color:#0B2226}
+.acd{color:#4FD9E0}.acl{color:#12808B}
+</style>
+<script>
+window.__timelines = window.__timelines || {};
+// Small words sharpen into place, hero words rise out of a mask, each on the second it is spoken (data-t).
+window.wordsIn = function (tl, root) {
+  document.querySelectorAll(root + " .w").forEach(function (el) {
+    tl.fromTo(el, { opacity: 0, y: 14, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.36, ease: "power3.out" }, Number(el.dataset.t));
+  });
+  document.querySelectorAll(root + " .h").forEach(function (el) {
+    tl.fromTo(el, { yPercent: 118 }, { yPercent: 0, duration: 0.5, ease: "power4.out" }, Number(el.dataset.t));
+    tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, Number(el.dataset.t));
+  });
+};
+</script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="29.5" data-width="1080" data-height="1920">
+  <canvas id="stage" width="1080" height="1920" data-layout-ignore></canvas>
+  <div id="s1" class="scene" data-composition-id="s1" data-composition-src="compositions/s1.html" data-start="0" data-duration="5.9" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <div id="s2" class="scene" data-composition-id="s2" data-composition-src="compositions/s2.html" data-start="5.9" data-duration="5.73" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <div id="s3" class="scene" data-composition-id="s3" data-composition-src="compositions/s3.html" data-start="11.63" data-duration="2.58" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <div id="s4" class="scene" data-composition-id="s4" data-composition-src="compositions/s4.html" data-start="14.21" data-duration="6.29" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <div id="s5" class="scene" data-composition-id="s5" data-composition-src="compositions/s5.html" data-start="20.5" data-duration="5.45" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <div id="s6" class="scene" data-composition-id="s6" data-composition-src="compositions/s6.html" data-start="25.95" data-duration="3.55" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <audio id="voice" src="assets/voice.mp3" data-start="0" data-duration="29.46" data-track-index="2" data-volume="0.76"></audio>
+  <audio id="music" src="assets/music.mp3" data-start="0" data-duration="29.5" data-track-index="3" data-volume="0.07" data-fade-in="0.3" data-fade-out="1.4"></audio>
+  <audio id="whoosh1" src="assets/whoosh.mp3" data-start="5.62" data-duration="0.49" data-track-index="4" data-volume="0.22"></audio>
+  <audio id="whoosh2" src="assets/whoosh.mp3" data-start="10.82" data-duration="0.44" data-track-index="4" data-volume="0.2" data-playback-rate="1.1"></audio>
+  <audio id="whoosh3" src="assets/whoosh.mp3" data-start="20.28" data-duration="0.49" data-track-index="4" data-volume="0.22"></audio>
+  <audio id="whoosh4" src="assets/whoosh.mp3" data-start="24.76" data-duration="0.57" data-track-index="4" data-volume="0.2" data-playback-rate="0.85"></audio>
+</div>
+<script src="lib/stage.js"></script>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.to({}, { duration: 29.5 }, 0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

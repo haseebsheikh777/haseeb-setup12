@@ -1,0 +1,36 @@
+<template>
+<style>
+#root{position:absolute;inset:0}
+.np{position:absolute;left:290px;top:930px;width:500px;height:560px;background:#fff;border-radius:22px;backface-visibility:hidden;border:2px solid #E9E9E5}
+#s3-rings{position:absolute;left:290px;top:898px}
+#s3-loop{position:absolute;left:700px;top:1350px;width:180px;height:180px;border-radius:90px;background:#1A1A1A}
+</style>
+<div id="root" data-composition-id="s3" data-width="1080" data-height="1920">
+  <div id="s3-stage" class="layer">
+    <div class="ln" style="top:380px;font-size:66px"><span class="w" data-t="0.02">Instead</span> <span class="w" data-t="0.4">of</span></div>
+    <div class="ln hero" style="top:465px;font-size:122px"><span class="w" data-t="0.69">repeatedly</span></div>
+    <div class="ln" style="top:612px;font-size:74px"><span class="w" data-t="1.11">reading</span> <span class="w" data-t="1.51">your</span> <span class="w" data-t="1.81">notes,</span></div>
+    <div id="s3-pad" class="layer">
+      <div id="np0" class="np soft"><div class="sk d" style="left:50px;top:80px;width:240px"></div><div class="sk" style="left:50px;top:150px;width:400px"></div><div class="sk" style="left:50px;top:200px;width:370px"></div><div class="sk" style="left:50px;top:250px;width:400px"></div><div class="sk" style="left:50px;top:300px;width:250px"></div><div class="sk" style="left:50px;top:380px;width:390px"></div><div class="sk" style="left:50px;top:430px;width:330px"></div></div>
+      <div id="np1" class="np"><div class="sk d" style="left:50px;top:80px;width:240px"></div><div class="sk" style="left:50px;top:150px;width:400px"></div><div class="sk" style="left:50px;top:200px;width:370px"></div><div class="sk" style="left:50px;top:250px;width:400px"></div><div class="sk" style="left:50px;top:300px;width:250px"></div><div class="sk" style="left:50px;top:380px;width:390px"></div><div class="sk" style="left:50px;top:430px;width:330px"></div></div>
+      <div id="np2" class="np"><div class="sk d" style="left:50px;top:80px;width:240px"></div><div class="sk" style="left:50px;top:150px;width:400px"></div><div class="sk" style="left:50px;top:200px;width:370px"></div><div class="sk" style="left:50px;top:250px;width:400px"></div><div class="sk" style="left:50px;top:300px;width:250px"></div><div class="sk" style="left:50px;top:380px;width:390px"></div><div class="sk" style="left:50px;top:430px;width:330px"></div></div>
+      <div id="np3" class="np"><div class="sk d" style="left:50px;top:80px;width:240px"></div><div class="sk" style="left:50px;top:150px;width:400px"></div><div class="sk" style="left:50px;top:200px;width:370px"></div><div class="sk" style="left:50px;top:250px;width:400px"></div><div class="sk" style="left:50px;top:300px;width:250px"></div><div class="sk" style="left:50px;top:380px;width:390px"></div><div class="sk" style="left:50px;top:430px;width:330px"></div></div>
+      <svg id="s3-rings" width="500" height="70" viewBox="0 0 500 70" fill="none" stroke="#1A1A1A" stroke-width="9" stroke-linecap="round"><path d="M50 60V14M100 60V14M150 60V14M200 60V14M250 60V14M300 60V14M350 60V14M400 60V14M450 60V14"/></svg>
+      <div id="s3-loop" class="soft"><svg id="s3-arrow" width="180" height="180" viewBox="0 0 180 180" fill="none" stroke="#F5F5F3" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="M132 72A46 46 0 1 0 136 98"/><path d="M136 42V74H104"/></svg></div>
+    </div>
+  </div>
+</div>
+<script>
+{
+const tl = gsap.timeline({ paused: true });
+wordsIn(tl, "#s3-stage");
+tl.fromTo("#s3-pad", { x: 420, opacity: 0, filter: "blur(12px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power4.out" }, 0);
+tl.fromTo("#s3-arrow", { rotation: 0 }, { rotation: 1080, duration: 1.6, ease: "none" }, 0.6);
+["#np3", "#np2", "#np1"].forEach(function (p, i) {
+  tl.fromTo(p, { rotationX: 0, transformPerspective: 1500, transformOrigin: "50% 0%" }, { rotationX: 100, duration: 0.42, ease: "power2.in" }, 0.62 + i * 0.46);
+});
+tl.to("#s3-stage", { opacity: 0, scale: 0.78, filter: "blur(10px) grayscale(1)", transformOrigin: "50% 55%", duration: 0.26, ease: "power2.in" }, 2.3);
+window.__timelines["s3"] = tl;
+}
+</script>
+</template>

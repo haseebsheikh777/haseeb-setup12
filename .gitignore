@@ -1,0 +1,14 @@
+# Reinstallable tools
+node_modules/
+tools/whisper-env/
+tools/python/
+
+# Caches
+.hyperframes/
+.thumbnails/
+.waveform-cache/
+
+# Secrets
+.env
+.env.*
+.claude/settings.local.json
