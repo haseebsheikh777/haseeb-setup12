@@ -1,0 +1,375 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 4,
+    "findings": [
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 1.639,
+        "selector": "#s1-a > div:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 573.72,
+          "top": 496.49,
+          "right": 841.11,
+          "bottom": 623.49,
+          "width": 267.39,
+          "height": 127
+        },
+        "containerSelector": "#s1-a > div:nth-of-type(2) > span:nth-of-type(2)",
+        "text": "legal",
+        "fixHint": "Text is 267px x 127px inside 281px x 177px and overflows by up to 43px; increase the container height to at least ~220px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 566.92,
+          "top": 403.84,
+          "right": 847.91,
+          "bottom": 580.63,
+          "width": 280.98,
+          "height": 176.78
+        },
+        "overflow": {
+          "bottom": 42.86
+        },
+        "dataAttributes": {
+          "data-t": "1.55"
+        },
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 573.72,
+          "y": 496.49,
+          "width": 267.39,
+          "height": 127
+        },
+        "firstSeen": 1.639,
+        "lastSeen": 1.639,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.639
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 1.639,
+        "selector": "#s1-a > div:nth-of-type(2) > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 573.72,
+          "top": 476.49,
+          "right": 841.11,
+          "bottom": 612.49,
+          "width": 267.39,
+          "height": 136
+        },
+        "containerSelector": "#s1-a > div:nth-of-type(2) > span:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 566.92,
+          "top": 403.84,
+          "right": 847.91,
+          "bottom": 580.63,
+          "width": 280.98,
+          "height": 176.78
+        },
+        "overflow": {
+          "bottom": 31.86
+        },
+        "dataAttributes": {
+          "data-t": "1.55"
+        },
+        "sourceFile": "compositions/s1.html",
+        "bbox": {
+          "x": 573.72,
+          "y": 476.49,
+          "width": 267.39,
+          "height": 136
+        },
+        "firstSeen": 1.639,
+        "lastSeen": 1.639,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.639
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 14.75,
+        "selector": "#s4-a > div:nth-of-type(2) > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 224.23,
+          "top": 536.49,
+          "right": 565.67,
+          "bottom": 605.49,
+          "width": 341.44,
+          "height": 69
+        },
+        "containerSelector": "#s4-a > div:nth-of-type(2) > span:nth-of-type(1)",
+        "text": "scenario",
+        "fixHint": "Text is 341px x 69px inside 351px x 127px and overflows by up to 38px; increase the container height to at least ~165px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 219.34,
+          "top": 440.13,
+          "right": 570.56,
+          "bottom": 567.52,
+          "width": 351.22,
+          "height": 127.39
+        },
+        "overflow": {
+          "bottom": 37.97
+        },
+        "dataAttributes": {
+          "data-t": "0.48"
+        },
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 224.23,
+          "y": 536.49,
+          "width": 341.44,
+          "height": 69
+        },
+        "firstSeen": 14.75,
+        "lastSeen": 14.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.75
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 14.75,
+        "selector": "#s4-a > div:nth-of-type(2) > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 224.23,
+          "top": 519.49,
+          "right": 565.67,
+          "bottom": 617.49,
+          "width": 341.44,
+          "height": 98
+        },
+        "containerSelector": "#s4-a > div:nth-of-type(2) > span:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 219.34,
+          "top": 440.13,
+          "right": 570.56,
+          "bottom": 567.52,
+          "width": 351.22,
+          "height": 127.39
+        },
+        "overflow": {
+          "bottom": 49.97
+        },
+        "dataAttributes": {
+          "data-t": "0.48"
+        },
+        "sourceFile": "compositions/s4.html",
+        "bbox": {
+          "x": 224.23,
+          "y": 519.49,
+          "width": 341.44,
+          "height": 98
+        },
+        "firstSeen": 14.75,
+        "lastSeen": 14.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.75
+        ]
+      }
+    ],
+    "duration": 29.5,
+    "samples": [
+      1.639,
+      4.917,
+      8.194,
+      11.472,
+      14.75,
+      18.028,
+      21.306,
+      24.583,
+      27.861,
+      29.467
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.639,
+      8.194,
+      14.75,
+      21.306,
+      27.861
+    ],
+    "checked": 17,
+    "passed": 17
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"towards qualification.\" (2 words) is on screen 1.27 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "towards qualification.",
+        "selector": "#s6-stage > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s6.html",
+        "bbox": {
+          "x": 288.83,
+          "y": 774.63,
+          "width": 189.7,
+          "height": 68
+        },
+        "time": 28.234,
+        "words": 2,
+        "seconds": 1.27,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 27.875,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.25,
+            "opacity": 0.6,
+            "heightPx": 68
+          },
+          {
+            "time": 28.375,
+            "opacity": 0.97,
+            "heightPx": 68
+          },
+          {
+            "time": 28.5,
+            "opacity": 1,
+            "heightPx": 68
+          },
+          {
+            "time": 28.625,
+            "opacity": 1,
+            "heightPx": 72
+          },
+          {
+            "time": 29,
+            "opacity": 1,
+            "heightPx": 68
+          },
+          {
+            "time": 29.125,
+            "opacity": 1,
+            "heightPx": 68
+          },
+          {
+            "time": 29.25,
+            "opacity": 1,
+            "heightPx": 68
+          },
+          {
+            "time": 29.375,
+            "opacity": 1,
+            "heightPx": 68
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 236
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "05f9aade-f8f5-4397-9832-fc6db840a340",
+    "revision": null,
+    "report": "E:\\Claude Setup AI\\projects\\2026-12-23-law-explainer\\.hyperframes\\artifacts\\checks\\05f9aade-f8f5-4397-9832-fc6db840a340.json",
+    "attribution": "inputs-changed"
+  },
+  "_meta": {
+    "version": "0.10.63",
+    "latestVersion": "0.10.63",
+    "updateAvailable": false,
+    "checkedAt": "2026-12-22T20:48:08.694Z"
+  }
+}

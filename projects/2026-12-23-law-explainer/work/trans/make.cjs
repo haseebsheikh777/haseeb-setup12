@@ -1,0 +1,11 @@
+const fs=require('fs');let s=fs.readFileSync('lib/stage.js','utf8');const i=s.indexOf('  window.addEventListener("hf-seek"');if(i<0)throw 1;
+fs.writeFileSync('work/trans/lib/stage.js',s.slice(0,i)+fs.readFileSync('work/trans/demo.js','utf8'));
+const N=['Roshni badalti hai','Kitaab ka panna','Camera ghoomta hai','Zoom andar','Gol roshni'];
+const S=['Koi patti nahi, ek hi lagataar shot','Scene panne ki tarah palat-ta hai','Tez camera move, blur ke saath','Camera andar ja kar naye scene mein','Roshni object se phailti hai'];
+fs.writeFileSync('work/trans/index.html',`<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/><script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#071A1D}body{font-family:Outfit,sans-serif;font-weight:400;color:#F1FAFA}
+#comp{position:absolute;left:0;top:0;width:1080px;height:1920px}#stage{position:absolute;left:-3000px;top:0}.t{position:absolute;left:0;width:1080px;text-align:center;line-height:1.1;letter-spacing:-.02em}
+.n{top:560px;font-size:300px;font-weight:300;color:#4FD9E0}.h{top:900px;font-size:92px}.s{top:1030px;font-size:46px;color:#A8E0E4}.p{position:absolute;left:50%;top:230px;transform:translateX(-50%);background:#17363C;color:#F1FAFA;font-size:46px;line-height:1;padding:24px 40px;border-radius:50px;white-space:nowrap}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="20.5" data-width="1080" data-height="1920"><canvas id="stage" width="1080" height="1920" data-layout-ignore></canvas><canvas id="comp" width="1080" height="1920" data-layout-ignore></canvas>
+${N.map((n,i)=>`<div id="c${i}" class="clip" data-start="${(i*4.1).toFixed(2)}" data-duration="0.8" data-track-index="1"><div class="t n">${i+1}</div><div class="t h">${n}</div><div class="t s">${S[i]}</div></div><div id="l${i}" class="clip" data-start="${(i*4.1+.8).toFixed(2)}" data-duration="3.3" data-track-index="1"><div class="p">${i+1}. ${n}</div></div>`).join('\n')}
+</div><script src="lib/stage.js"></script><script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});tl.to({},{duration:20.5},0);window.__timelines["main"]=tl;</script></body></html>`);

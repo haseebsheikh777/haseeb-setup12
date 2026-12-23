@@ -1,0 +1,2 @@
+C=$(ls -d ~/.cache/hyperframes/chrome/chrome-headless-shell/*/*/chrome-headless-shell.exe | head -1); P="E:/Claude Setup AI/projects/2026-12-23-law-explainer"
+for i in "$@"; do "$C" --no-sandbox --use-angle=d3d11 --enable-gpu --ignore-gpu-blocklist --hide-scrollbars --allow-file-access-from-files --virtual-time-budget=4000 --window-size=2000,1130 --screenshot="$P/storyboard/idea-$i.png" "file:///E:/Claude%20Setup%20AI/projects/2026-12-23-law-explainer/work/story/b$i.html" 2>&1 | grep -iE "stage shader|TypeError|ReferenceError|Uncaught" ; done; ls -la "$P/storyboard"

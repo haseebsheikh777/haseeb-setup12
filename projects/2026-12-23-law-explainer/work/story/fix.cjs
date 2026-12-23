@@ -1,0 +1,10 @@
+const fs=require('fs');let f='work/story/boards.js',s=fs.readFileSync(f,'utf8');
+const r=(a,b)=>{if(s.split(a).length!==2)throw Error('x'+(s.split(a).length-1)+' '+a);s=s.replace(a,()=>b)};
+r('  Object.assign(G, {','  const circ = (r) => Array.from({ length: 48 }, (_, i) => [r * Math.cos((i / 24) * Math.PI), r * Math.sin((i / 24) * Math.PI)]);\n  Object.assign(G, {');
+r('ext(rr(1.9, 1.9, 0.949), 0.1, 0.03)','ext(circ(0.95), 0.1, 0.03)'); r('ext(rr(1.8, 1.8, 0.899), 0.16, 0.04)','ext(circ(0.9), 0.16, 0.04)');
+r('A = M(T(0.55, 1.2, -0.6), RY(-14))','A = M(T(0.5, 1.05, -0.6), RY(-14), S(0.9))'); r('up = lit ? 0.42 : 0;','up = lit ? 0.4 : 0;');
+r('M(A, T(-0.55, 0.95 + up, 0))','M(A, T(-0.55, 0.95 + up / 2, 0), S(1, 1 + up / 0.9, 1))'); r('T(0.55, 0.95 + up + (lit ? 0.12 : 0), 0)','T(0.55, 0.95 + up, 0)');
+r('Math.abs(x - 0.1) < 1.95 && y < 3.3 && Math.abs(z) < 1.3','Math.abs(x - 0.1) < 2.15 && y < 3.45'); r('if (y > 3.9) continue','if (y > (lit ? 3.55 : 3.9)) continue');
+r('T(0, 2.35, -1.1), RY(-6), RX(-3)','T(0, 2.2, -1.1), RY(-6), RX(-3), S(0.94)');
+fs.writeFileSync(f,s);
+f='work/story/make.cjs';s=fs.readFileSync(f,'utf8');r("font-weight:${(f.match(/(\\d{3})/)||[,'100 900'])[1]}","font-weight:100 900");fs.writeFileSync(f,s);

@@ -1,0 +1,74 @@
+◆  Capturing 30 frames at [5.35s, 5.55s, 5.65s, 5.75s, 5.85s, 5.95s, 6.1s, 6.3s, 10.7s, 10.86s, 10.92s, 10.98s, 11.05s, 11.15s, 20.05s, 20.2s, 20.3s, 20.4s, 20.5s, 20.65s, 20.85s, 21.1s, 21.8s, 23s, 24.6s, 24.8s, 24.88s, 24.95s, 25.05s, 25.2s] from 2026-12-23-law-explainer
+
+   Fonts: 7 loaded
+   Note: added an end-of-timeline frame at 29.25s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/31 at 5.35s
+[hyperframes] snapshot: frame 2/31 at 5.55s
+[hyperframes] snapshot: frame 3/31 at 5.65s
+[hyperframes] snapshot: frame 4/31 at 5.75s
+[hyperframes] snapshot: frame 5/31 at 5.85s
+[hyperframes] snapshot: frame 6/31 at 5.95s
+[hyperframes] snapshot: frame 7/31 at 6.1s
+[hyperframes] snapshot: frame 8/31 at 6.3s
+[hyperframes] snapshot: frame 9/31 at 10.7s
+[hyperframes] snapshot: frame 10/31 at 10.86s
+[hyperframes] snapshot: frame 11/31 at 10.92s
+[hyperframes] snapshot: frame 12/31 at 10.98s
+[hyperframes] snapshot: frame 13/31 at 11.05s
+[hyperframes] snapshot: frame 14/31 at 11.15s
+[hyperframes] snapshot: frame 15/31 at 20.05s
+[hyperframes] snapshot: frame 16/31 at 20.2s
+[hyperframes] snapshot: frame 17/31 at 20.3s
+[hyperframes] snapshot: frame 18/31 at 20.4s
+[hyperframes] snapshot: frame 19/31 at 20.5s
+[hyperframes] snapshot: frame 20/31 at 20.65s
+[hyperframes] snapshot: frame 21/31 at 20.85s
+[hyperframes] snapshot: frame 22/31 at 21.1s
+[hyperframes] snapshot: frame 23/31 at 21.8s
+[hyperframes] snapshot: frame 24/31 at 23s
+[hyperframes] snapshot: frame 25/31 at 24.6s
+[hyperframes] snapshot: frame 26/31 at 24.8s
+[hyperframes] snapshot: frame 27/31 at 24.88s
+[hyperframes] snapshot: frame 28/31 at 24.95s
+[hyperframes] snapshot: frame 29/31 at 25.05s
+[hyperframes] snapshot: frame 30/31 at 25.2s
+[hyperframes] snapshot: frame 31/31 at 29.25s
+   Revision: none (inputs-changed)
+   State: E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\video-state.json
+
+◇  31 snapshots saved to E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-00-at-5.35s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-01-at-5.55s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-02-at-5.65s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-03-at-5.75s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-04-at-5.85s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-05-at-5.95s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-06-at-6.1s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-07-at-6.3s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-08-at-10.7s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-09-at-10.86s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-10-at-10.92s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-11-at-10.98s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-12-at-11.05s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-13-at-11.15s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-14-at-20.05s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-15-at-20.2s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-16-at-20.3s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-17-at-20.4s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-18-at-20.5s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-19-at-20.65s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-20-at-20.85s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-21-at-21.1s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-22-at-21.8s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-23-at-23s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-24-at-24.6s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-25-at-24.8s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-26-at-24.88s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-27-at-24.95s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-28-at-25.05s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-29-at-25.2s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\frame-30-at-29.25s.png
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\contact-sheet-1.jpg (grid view for AI review)
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\contact-sheet-2.jpg (grid view for AI review)
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\contact-sheet-3.jpg (grid view for AI review)
+   E:\Claude Setup AI\projects\2026-12-23-law-explainer\.hyperframes\artifacts\snapshots\99fc6801-adb2-482d-b508-12cf63c4c8e6\contact-sheet-4.jpg (grid view for AI review)
